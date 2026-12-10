@@ -1,0 +1,5 @@
+Bulan,No,Tanggal,Uraian,Penerimaan,Pengeluaran,Saldo
+[bulan],1,,Sisa saldo bulan sebelumnya,,,=E2-F2
+[bulan],2,,,,,=G2+E3-F3
+[bulan],3,,,,,=G3+E4-F4
+[bulan],,,JUMLAH,=SUM(E2:E4),=SUM(F2:F4),=E5-F5

@@ -1,0 +1,6 @@
+Bulan,Tanggal Penerimaan,Uraian Penerimaan,No Bukti Penerimaan,Jumlah Penerimaan,Tanggal Pengeluaran,Uraian Pengeluaran,No Bukti Pengeluaran,Jumlah Pengeluaran
+[bulan],,Sisa saldo bulan sebelumnya,,,,,,
+[bulan],,Terima dana [bantuan] [tahap],,,,,,
+[bulan],,,,,,[komponen dan bulan belanja],,
+[bulan],,JUMLAH PENERIMAAN,,=SUM(E2:E4),,JUMLAH PENGELUARAN,,=SUM(I2:I4)
+[bulan],,,,,,SALDO AKHIR BULAN,,=E5-I5

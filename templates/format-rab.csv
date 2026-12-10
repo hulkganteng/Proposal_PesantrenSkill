@@ -1,0 +1,10 @@
+Tahap,No,Komponen,Huruf,Uraian,Volume,Satuan,Harga Satuan,Jumlah,Catatan
+I,1,Pembelian atau pengadaan buku teks pelajaran,a,,,,,=F2*H2,
+I,1,Pembelian atau pengadaan buku teks pelajaran,b,,,,,=F3*H3,
+I,2,Kegiatan penerimaan santri baru,a,,,,,=F4*H4,Tidak untuk honor panitia
+I,3,Kegiatan pembelajaran dan proses belajar mengajar,a,,,,,=F5*H5,Tidak untuk honor guru atau barang pribadi
+I,4,Penggandaan bahan pembelajaran,a,,,,,=F6*H6,
+I,5,Bahan habis pakai,a,,,,,=F7*H7,
+I,6,Peningkatan mutu pendidik,a,,,,,=F8*H8,Hanya transport dan konsumsi
+I,7,Operasional dan manajemen pengelolaan dana,a,,,,,=F9*H9,
+I,B,Bantuan guru,1,[nama guru],6,bulan,,=F10*H10,Ijazah dan jam mengajar per minggu di daftar guru
